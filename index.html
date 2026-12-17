@@ -6,18 +6,18 @@
     <meta name="theme-color" content="#131318" />
     <meta
       name="description"
-      content="Chroniq records your meetings on your Mac, transcribes them locally and turns them into summaries, decisions and action items with a local model, Gemini, OpenAI, Anthropic or your own server."
+      content="Record and transcribe on your Mac. Search meetings and documents, ask questions with cited answers and track to-dos. Run AI locally or choose your provider."
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Chroniq" />
-    <meta property="og:title" content="Chroniq — Your meetings, kept close" />
+    <meta property="og:title" content="Chroniq — Ask your meetings" />
     <meta
       property="og:description"
-      content="Record on purpose. Transcribe on your Mac. Keep summaries, decisions and next steps you can check against the conversation."
+      content="Search across meetings and documents. Get answers with sources and follow up on decisions, all on your Mac or with the AI provider you choose."
     />
     <meta
       property="og:image"
-      content="https://syscake.github.io/chroniq-site/assets/ChroniqLockup-2x.png"
+      content="https://chroniq.syscake.it/assets/ChroniqLockup-2x.png"
     />
     <meta property="og:url" content="https://chroniq.syscake.it/" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -28,7 +28,7 @@
     <link rel="apple-touch-icon" href="assets/ChroniqAppIcon-1024.png" />
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="stylesheet" href="styles.css" />
-    <title>Chroniq — Your meetings, kept close</title>
+    <title>Chroniq — Ask your meetings</title>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -38,344 +38,245 @@
         <img src="assets/ChroniqMarkReversed.svg" alt="" width="28" height="28" />
         <img class="brand-wordmark" src="assets/ChroniqWordmark.svg" alt="Chroniq" width="78" height="21" />
       </a>
-      <nav aria-label="Primary navigation">
-        <a href="#how">How it works</a>
-        <a href="#outcomes">Outcomes</a>
-        <a href="#providers">Models</a>
+      <nav id="navigation" aria-label="Primary navigation">
+        <a href="#how">Product tour</a>
+        <a href="#recording">Recording</a>
+        <a href="#providers">AI models</a>
         <a href="#privacy">Privacy</a>
         <a href="#questions">FAQ</a>
       </nav>
       <a class="header-download" href="https://github.com/SysCake/chroniq-site/releases/download/v0.6.1/Chroniq-0.6.1-macOS-arm64.dmg" data-release-link>
         <span data-release-label="compact">Download 0.6.1</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v9m-4-4 4 4 4-4M2 12v2h12v-2"/></svg>
       </a>
+      <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu" hidden>
+        <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M2 7h18M2 15h18"/></svg>
+      </button>
     </header>
 
     <main id="main">
-      <section class="hero on-night" id="top" aria-labelledby="hero-title">
+      <section class="hero night" id="top" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">Meeting recorder for macOS</p>
-          <h1 id="hero-title">Your meetings,<br />kept close.</h1>
-          <p class="lead">
-            Chroniq records your voice and the meeting audio on your Mac, transcribes them
-            locally, and turns the conversation into a summary, decisions and action items
-            you can check against every word that was said.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://github.com/SysCake/chroniq-site/releases/download/v0.6.1/Chroniq-0.6.1-macOS-arm64.dmg" data-release-link>
+          <p class="eyebrow"><span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> Local-first AI for Mac</p>
+          <h1 id="hero-title">Ask your <em>meetings.</em></h1>
+          <p class="intro">Record and transcribe on your Mac. Ask Chroniq about meetings and documents using local AI or your choice of provider.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/SysCake/chroniq-site/releases/download/v0.6.1/Chroniq-0.6.1-macOS-arm64.dmg" data-release-link>
+              <svg width="18" height="21" viewBox="0 0 24 28" fill="currentColor" aria-hidden="true"><path d="M19.6 14.8c0-2.6 2.1-4.1 3-4.7-1.6-2.4-4.1-2.7-5-2.8-2.2-.2-4.2 1.3-5.3 1.3-1.1 0-2.8-1.2-4.6-1.2C3.9 7.5 1 10.6 1 15.1c0 3.2 1.3 6.7 3 9.1 1.1 1.6 2.2 3.1 4 3 1.7 0 2.4-1.1 4.5-1.1 2.1 0 2.7 1.1 4.5 1.1 1.8-.1 2.9-1.6 4-3.1 1.2-1.8 1.8-3.5 1.9-3.6-.1 0-3.3-1.3-3.3-5.7ZM16.3 4.7c1-1.2 1.6-2.9 1.5-4.5-1.4.1-3.2.9-4.2 2.1-.9 1-1.7 2.7-1.5 4.3 1.6.1 3.2-.7 4.2-1.9Z"/></svg>
               <span data-release-label>Download Chroniq 0.6.1</span>
-              <span class="button-arrow" aria-hidden="true">↓</span>
             </a>
-            <a class="text-link" href="#how">See how it works <span aria-hidden="true">→</span></a>
+            <a class="tour-link" href="#how">Explore the app <span aria-hidden="true">↓</span></a>
           </div>
-          <p class="requirements">macOS 15 or later · Apple silicon · Signed and notarized</p>
+          <p class="requirements">Apple silicon · macOS 15+ · No account required</p>
         </div>
-
-        <figure class="shot hero-stage">
-          <div class="appearance-toggle" role="group" aria-label="App appearance in screenshots">
-            <span>App appearance</span>
-            <div class="segmented">
+        <figure class="stage">
+          <svg class="waves" viewBox="0 0 1440 540" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="1.2">
+              <path d="M-20 135 C112 -180 165 510 410 306 S940 250 1040 270 C1200 215 1290 -150 1460 200"/>
+              <path d="M-20 140 C112 -169 165 502 410 306 S940 250 1040 270 C1200 224 1290 -138 1460 205"/>
+              <path d="M-20 145 C112 -158 165 494 410 306 S940 250 1040 270 C1200 233 1290 -126 1460 210"/>
+              <path d="M-20 150 C112 -147 165 486 410 306 S940 250 1040 270 C1200 242 1290 -114 1460 215"/>
+              <path d="M-20 155 C112 -136 165 478 410 306 S940 250 1040 270 C1200 251 1290 -102 1460 220"/>
+              <path d="M-20 160 C112 -125 165 470 410 306 S940 250 1040 270 C1200 260 1290 -90 1460 225"/>
+              <path d="M-20 165 C112 -114 165 462 410 306 S940 250 1040 270 C1200 269 1290 -78 1460 230"/>
+              <path d="M-20 170 C112 -103 165 454 410 306 S940 250 1040 270 C1200 278 1290 -66 1460 235"/>
+              <path d="M-20 175 C112 -92 165 446 410 306 S940 250 1040 270 C1200 287 1290 -54 1460 240"/>
+              <path d="M-20 180 C112 -81 165 438 410 306 S940 250 1040 270 C1200 296 1290 -42 1460 245"/>
+              <path d="M-20 185 C112 -70 165 430 410 306 S940 250 1040 270 C1200 305 1290 -30 1460 250"/>
+              <path d="M-20 190 C112 -59 165 422 410 306 S940 250 1040 270 C1200 314 1290 -18 1460 255"/>
+              <path d="M-20 195 C112 -48 165 414 410 306 S940 250 1040 270 C1200 323 1290 -6 1460 260"/>
+              <path d="M-20 200 C112 -37 165 406 410 306 S940 250 1040 270 C1200 332 1290 6 1460 265"/>
+              <path d="M-20 205 C112 -26 165 398 410 306 S940 250 1040 270 C1200 341 1290 18 1460 270"/>
+              <path d="M-20 210 C112 -15 165 390 410 306 S940 250 1040 270 C1200 350 1290 30 1460 275"/>
+              <path d="M-20 215 C112 -4 165 382 410 306 S940 250 1040 270 C1200 359 1290 42 1460 280"/>
+              <path d="M-20 220 C112 7 165 374 410 306 S940 250 1040 270 C1200 368 1290 54 1460 285"/>
+              <path d="M-20 225 C112 18 165 366 410 306 S940 250 1040 270 C1200 377 1290 66 1460 290"/>
+              <path d="M-20 230 C112 29 165 358 410 306 S940 250 1040 270 C1200 386 1290 78 1460 295"/>
+              <path d="M-20 235 C112 40 165 350 410 306 S940 250 1040 270 C1200 395 1290 90 1460 300"/>
+              <path d="M-20 240 C112 51 165 342 410 306 S940 250 1040 270 C1200 404 1290 102 1460 305"/>
+              <path d="M-20 245 C112 62 165 334 410 306 S940 250 1040 270 C1200 413 1290 114 1460 310"/>
+              <path d="M-20 250 C112 73 165 326 410 306 S940 250 1040 270 C1200 422 1290 126 1460 315"/>
+              <path d="M-20 255 C112 84 165 318 410 306 S940 250 1040 270 C1200 431 1290 138 1460 320"/>
+              <path d="M-20 260 C112 95 165 310 410 306 S940 250 1040 270 C1200 440 1290 150 1460 325"/>
+              <path d="M-20 265 C112 106 165 302 410 306 S940 250 1040 270 C1200 449 1290 162 1460 330"/>
+              <path d="M-20 270 C112 117 165 294 410 306 S940 250 1040 270 C1200 458 1290 174 1460 335"/>
+              <path d="M-20 275 C112 128 165 286 410 306 S940 250 1040 270 C1200 467 1290 186 1460 340"/>
+              <path d="M-20 280 C112 139 165 278 410 306 S940 250 1040 270 C1200 476 1290 198 1460 345"/>
+              <path d="M-20 285 C112 150 165 270 410 306 S940 250 1040 270 C1200 485 1290 210 1460 350"/>
+              <path d="M-20 290 C112 161 165 262 410 306 S940 250 1040 270 C1200 494 1290 222 1460 355"/>
+              <path d="M-20 295 C112 172 165 254 410 306 S940 250 1040 270 C1200 503 1290 234 1460 360"/>
+              <path d="M-20 300 C112 183 165 246 410 306 S940 250 1040 270 C1200 512 1290 246 1460 365"/>
+              <path d="M-20 305 C112 194 165 238 410 306 S940 250 1040 270 C1200 521 1290 258 1460 370"/>
+              <path d="M-20 310 C112 205 165 230 410 306 S940 250 1040 270 C1200 530 1290 270 1460 375"/>
+              <path d="M-20 315 C112 216 165 222 410 306 S940 250 1040 270 C1200 539 1290 282 1460 380"/>
+              <path d="M-20 320 C112 227 165 214 410 306 S940 250 1040 270 C1200 548 1290 294 1460 385"/>
+              <path d="M-20 325 C112 238 165 206 410 306 S940 250 1040 270 C1200 557 1290 306 1460 390"/>
+              <path d="M-20 330 C112 249 165 198 410 306 S940 250 1040 270 C1200 566 1290 318 1460 395"/>
+              <path d="M-20 335 C112 260 165 190 410 306 S940 250 1040 270 C1200 575 1290 330 1460 400"/>
+              <path d="M-20 340 C112 271 165 182 410 306 S940 250 1040 270 C1200 584 1290 342 1460 405"/>
+            </g>
+          </svg>
+          <a class="capture" href="assets/home-dark.png" aria-label="Open full-size home screenshot">
+              <img data-screenshot="home" src="assets/home-dark.png" width="2360" height="1580" fetchpriority="high" alt="Chroniq Home with a search field, recent meetings, open to-dos, documents and questions." />
+            </a>
+          <figcaption>
+            <span>Home · Choose which meetings, tasks, folders and questions to see.</span>
+            <div class="appearance" role="group" aria-label="Screenshot appearance" hidden>
               <button type="button" data-preview-appearance="dark" aria-pressed="true">Dark</button>
               <button type="button" data-preview-appearance="light" aria-pressed="false">Light</button>
             </div>
-          </div>
-          <a class="shot-frame" href="assets/workspace-dark.png" aria-label="View the full-size Chroniq workspace screenshot">
-            <img data-screenshot="workspace" src="assets/workspace-dark.png" width="2360" height="1520" fetchpriority="high"
-              alt="The Chroniq workspace: a meeting archive grouped by day and an example design review with its summary, key points, decisions and action items." />
-          </a>
-          <figcaption>The Chroniq workspace · example meeting with fictional content</figcaption>
+          </figcaption>
         </figure>
+      </section>
 
-        <div class="principles" aria-label="Principles">
-          <p>Recording starts only when you choose</p>
-          <p>Transcription runs on your Mac</p>
-          <p>Plain files you can inspect</p>
-          <p>No account, no analytics</p>
+      <section class="chapter" id="how" aria-labelledby="how-title">
+        <div class="heading reveal">
+          <p class="eyebrow">Search &amp; Ask</p>
+          <h2 id="how-title">“Why did we change<br /> the <em>welcome screen?</em>”</h2>
+          <p>It came up in a design review. The evidence was in a research note. Ask Chroniq once and open both sources.</p>
+        </div>
+        <div class="tour reveal">
+          <div class="choices">
+            <section>
+              <h3>Ask a question</h3>
+              <p>Ask in your own words. Each answer includes numbered references you can open to check a meeting, transcript passage or document. Use a local model or your chosen AI provider.</p>
+              <a class="capture" href="assets/ask-dark.png" aria-label="Open full-size ask screenshot">
+              <img data-screenshot="ask" src="assets/ask-dark.png" width="2360" height="1580" loading="lazy" alt="An example answer about the welcome screen with numbered references to research notes and the Northstar design review." />
+            </a>
+            </section>
+            <section>
+              <h3>Search by word or meaning</h3>
+              <p>Search past meetings and files by keyword. Include full transcripts if you choose. Enable on-device semantic search to find related passages across languages, even when the words differ.</p>
+              <a class="capture" href="assets/search-dark.png" aria-label="Open full-size search screenshot">
+              <img data-screenshot="search" src="assets/search-dark.png" width="2360" height="1580" loading="lazy" alt="Search results for “welcome screen” from the local index of meetings and documents." />
+            </a>
+            </section>
+            <section>
+              <h3>Bring in documents</h3>
+              <p>Choose local folders or individual Google Drive files. Chroniq indexes PDFs, Office files, Markdown and more on your Mac. Turn on text recognition for scanned PDFs and check indexing progress in Documents.</p>
+              <a class="capture" href="assets/documents-dark.png" aria-label="Open full-size documents screenshot">
+              <img data-screenshot="documents" src="assets/documents-dark.png" width="2360" height="1580" loading="lazy" alt="Documents shows the folders chosen for indexing and the status of each file." />
+            </a>
+            </section>
+          </div>
         </div>
       </section>
 
-      <section class="section" id="how" aria-labelledby="how-title">
-        <div class="section-heading reveal">
-          <p class="eyebrow">How it works</p>
-          <h2 id="how-title">Record. Transcribe.<br />Understand.</h2>
+      <section class="chapter tint" id="recording" aria-labelledby="recording-title">
+        <div class="heading reveal">
+          <p class="eyebrow">Recording &amp; transcription</p>
+          <h2 id="recording-title">Remember <em>who said what.</em></h2>
         </div>
-        <div class="steps">
-          <article class="reveal">
-            <span class="step-index">01</span>
-            <h3>Record on purpose</h3>
-            <p>Start from the toolbar, the menu bar or ⇧⌘R. Your microphone and the meeting audio are kept as two synchronized tracks and saved as lossless FLAC.</p>
-          </article>
-          <article class="reveal">
-            <span class="step-index">02</span>
+        <div class="spread reveal">
+          <a class="capture" href="assets/transcript-dark.png" aria-label="Open full-size transcript screenshot">
+              <img data-screenshot="transcript" src="assets/transcript-dark.png" width="2360" height="1580" loading="lazy" alt="A timed transcript of a design review with the speakers’ confirmed names." />
+            </a>
+          <div class="notes">
+            <h3>Record on your terms</h3>
+            <p>Start from the menu bar or toolbar. Pause the microphone, system audio or both. Continue the same meeting later and keep the two lossless audio tracks in your archive.</p>
             <h3>Transcribe on your Mac</h3>
-            <p>Apple SpeechTranscriber follows the conversation live on macOS 26. NVIDIA Parakeet transcribes after the meeting on macOS 15. Audio never leaves your Mac.</p>
-          </article>
-          <article class="reveal">
-            <span class="step-index">03</span>
-            <h3>Understand what was decided</h3>
-            <p>A summary, key points, decisions, action items and source-linked facts, written by the model you choose and editable in place.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section tinted" id="recording" aria-labelledby="recording-title">
-        <div class="split">
-          <div class="reveal">
-            <p class="eyebrow">Recording reminders</p>
-            <h2 id="recording-title">Never miss<br />a meeting.</h2>
-            <p class="lead">
-              Turn on reminders and Chroniq notices when another app — a call, a video
-              meeting — starts using your microphone. A quiet panel offers to record.
-              Nothing is captured until you click Start recording.
-            </p>
-            <ul class="checks">
-              <li>Off until you enable it in Settings</li>
-              <li>Chroniq reads only which app uses the microphone, never its audio</li>
-              <li>Ignore an app straight from the panel; allow it again in Settings</li>
-              <li>The menu bar shows the session, its timer and Stop at a glance</li>
-            </ul>
-          </div>
-          <div class="panel-stage reveal">
-            <figure class="shot">
-              <a class="shot-frame" href="assets/reminder-dark.png" aria-label="View the full-size recording reminder screenshot">
-                <img data-screenshot="reminder" src="assets/reminder-dark.png" width="1012" height="326" loading="lazy"
-                  alt="The recording reminder panel offering to start a recording, with an option to ignore the app using the microphone." />
-              </a>
-              <figcaption>Recording reminder</figcaption>
-            </figure>
-            <figure class="shot">
-              <a class="shot-frame" href="assets/menubar-dark.png" aria-label="View the full-size menu bar panel screenshot">
-                <img data-screenshot="menubar" src="assets/menubar-dark.png" width="732" height="612" loading="lazy"
-                  alt="The Chroniq menu bar panel with a Start Recording button, Open Archive, Settings and About." />
-              </a>
-              <figcaption>Menu bar panel</figcaption>
-            </figure>
+            <p>Follow along live with Apple SpeechTranscriber on macOS 26+. On macOS 15+, download NVIDIA Parakeet Ultra or v3 for transcription after recording.</p>
+            <h3>Put names to voices</h3>
+            <p>Optional speaker detection separates voices after recording. Confirm a name once and opt in to local voiceprints for suggestions in later meetings. You decide which names to apply.</p>
           </div>
         </div>
       </section>
 
-      <section class="section" id="transcription" aria-labelledby="transcription-title">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Transcript</p>
-          <h2 id="transcription-title">Follow along.<br />Stay in the conversation.</h2>
-          <p class="lead">
-            You and Meeting stay distinct, with timestamps on every turn. Search the
-            conversation, correct a word in place, and regenerate everything from the
-            original audio whenever you want.
-          </p>
+      <section class="chapter" id="outcomes" aria-labelledby="outcomes-title">
+        <div class="heading reveal">
+          <p class="eyebrow">From meeting to follow-up</p>
+          <h2 id="outcomes-title">What did we decide?<br /> <em>Who’s on it?</em></h2>
         </div>
-        <figure class="shot reveal">
-          <div class="appearance-toggle" role="group" aria-label="App appearance in screenshots">
-            <span>App appearance</span>
-            <div class="segmented">
-              <button type="button" data-preview-appearance="dark" aria-pressed="true">Dark</button>
-              <button type="button" data-preview-appearance="light" aria-pressed="false">Light</button>
-            </div>
-          </div>
-          <a class="shot-frame" href="assets/transcript-dark.png" aria-label="View the full-size transcript screenshot">
-            <img data-screenshot="transcript" src="assets/transcript-dark.png" width="2360" height="1520" loading="lazy"
-              alt="The Chroniq transcript with timed turns for You and Meeting, search, regeneration and Read and Edit modes." />
-          </a>
-          <figcaption>Timed transcript · fictional conversation</figcaption>
-        </figure>
-      </section>
-
-      <section class="section tinted" id="outcomes" aria-labelledby="outcomes-title">
-        <div class="split">
-          <div class="reveal">
-            <p class="eyebrow">Outcomes</p>
-            <h2 id="outcomes-title">From conversation<br />to clear next steps.</h2>
-            <p class="lead">
-              Every meeting gets a summary, key points, decisions and action items.
-              Facts keep the exact quotes they come from, one click away in the transcript.
-            </p>
-            <ul class="checks">
-              <li>Edit any section in place; your edits and their dates stay visible</li>
-              <li>Tick off action items as you complete them</li>
-              <li>Copy a single section, or all outcomes at once</li>
-              <li>Regenerate deliberately, from the transcript or from the audio</li>
-            </ul>
-          </div>
-          <figure class="shot reveal">
-            <div class="appearance-toggle" role="group" aria-label="App appearance in screenshots">
-              <span>App appearance</span>
-              <div class="segmented">
-                <button type="button" data-preview-appearance="dark" aria-pressed="true">Dark</button>
-                <button type="button" data-preview-appearance="light" aria-pressed="false">Light</button>
-              </div>
-            </div>
-            <a class="shot-frame" href="assets/editing-dark.png" aria-label="View the full-size outcome editing screenshot">
-              <img data-screenshot="editing" src="assets/editing-dark.png" width="2360" height="1520" loading="lazy"
-                alt="Editing a meeting summary in place in Chroniq, with key points and decisions below." />
+        <div class="tour reveal">
+          <div class="choices">
+            <section>
+              <h3>Review the meeting</h3>
+              <p>Edit the summary, key points and decisions. Trace facts back to exact quotes. Use Clean read to skip fillers and false starts while keeping the original transcript intact.</p>
+              <a class="capture" href="assets/workspace-dark.png" aria-label="Open full-size workspace screenshot">
+              <img data-screenshot="workspace" src="assets/workspace-dark.png" width="2360" height="1580" loading="lazy" alt="Northstar design review with participant names, a summary and key points." />
             </a>
-            <figcaption>Editing the summary in place</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section" id="providers" aria-labelledby="providers-title">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Models</p>
-          <h2 id="providers-title">Your model.<br />Your choice.</h2>
-          <p class="lead">
-            Write outcomes with a model that runs on your Mac, or with the provider you
-            already use. Chroniq keeps the same instructions, checks and source citations
-            for all of them.
-          </p>
-        </div>
-        <div class="providers reveal">
-          <article>
-            <span class="provider-tag local">On this Mac</span>
-            <h3>Local models</h3>
-            <p>GGUF models through llama.cpp, in a sandboxed service with no network access. Find them on Hugging Face from inside Chroniq or import your own.</p>
-          </article>
-          <article>
-            <span class="provider-tag">Your API key</span>
-            <h3>Google Gemini</h3>
-            <p>Gemini text models called directly from your Mac with your own API key.</p>
-          </article>
-          <article>
-            <span class="provider-tag">Your API key</span>
-            <h3>OpenAI</h3>
-            <p>The Responses API with your key. Requests are sent with response storage turned off.</p>
-          </article>
-          <article>
-            <span class="provider-tag">Your API key</span>
-            <h3>Anthropic</h3>
-            <p>Claude models through the Messages API, with your own key.</p>
-          </article>
-          <article>
-            <span class="provider-tag">Your server</span>
-            <h3>Compatible server</h3>
-            <p>Any OpenAI-compatible endpoint with JSON Schema, on your Mac or your network. Chroniq tests the model before using it.</p>
-          </article>
-        </div>
-        <p class="provider-note reveal">
-          Remote providers receive the transcript text and generation instructions — never
-          audio — and only after you acknowledge what will be sent. Keys stay in the macOS
-          Keychain. Chroniq never switches from a local model to a remote one on its own.
-        </p>
-        <div class="appearance-toggle reveal" role="group" aria-label="App appearance in screenshots">
-          <span>App appearance</span>
-          <div class="segmented">
-            <button type="button" data-preview-appearance="dark" aria-pressed="true">Dark</button>
-            <button type="button" data-preview-appearance="light" aria-pressed="false">Light</button>
-          </div>
-        </div>
-        <div class="duo">
-          <figure class="shot reveal">
-            <a class="shot-frame" href="assets/settings-dark.png" aria-label="View the full-size model settings screenshot">
-              <img data-screenshot="settings" src="assets/settings-dark.png" width="2360" height="1520" loading="lazy"
-                alt="Chroniq Settings, Artifacts pane: choosing the provider and model, with the API key and disclosure groups." />
+            </section>
+            <section>
+              <h3>Track to-dos</h3>
+              <p>See open action items across meetings, check owners and due dates, and mark work complete. Set up Home to show just your tasks, the team’s or anything still unassigned.</p>
+              <a class="capture" href="assets/todos-dark.png" aria-label="Open full-size todos screenshot">
+              <img data-screenshot="todos" src="assets/todos-dark.png" width="2360" height="1580" loading="lazy" alt="Open action items across several meetings with owners and deadlines." />
             </a>
-            <figcaption>Choosing a provider in Settings</figcaption>
-          </figure>
-          <figure class="shot reveal">
-            <a class="shot-frame" href="assets/models-dark.png" aria-label="View the full-size local model screenshot">
-              <img data-screenshot="models" src="assets/models-dark.png" width="2360" height="1520" loading="lazy"
-                alt="Adding a local model in Chroniq: Hugging Face search results with downloads, variants and model cards." />
+            </section>
+            <section>
+              <h3>Revisit open questions</h3>
+              <p>See which questions came up, who asked and whether anyone answered. Filter by answer status or speaker, then return to the conversation for context.</p>
+              <a class="capture" href="assets/questions-dark.png" aria-label="Open full-size questions screenshot">
+              <img data-screenshot="questions" src="assets/questions-dark.png" width="2360" height="1580" loading="lazy" alt="Questions from past meetings and whether they were answered." />
             </a>
-            <figcaption>Finding a local model on Hugging Face</figcaption>
-          </figure>
-        </div>
-      </section>
-
-      <section class="section on-night" id="privacy" aria-labelledby="privacy-title">
-        <div class="split">
-          <div class="privacy-mark reveal" aria-hidden="true">
-            <img src="assets/ChroniqMarkReversed.svg" alt="" width="300" height="300" />
-          </div>
-          <div class="reveal">
-            <p class="eyebrow">Privacy</p>
-            <h2 id="privacy-title">Your audio never<br />leaves your Mac.</h2>
-            <p class="lead">
-              Transcription always runs locally. Meetings are stored as plain audio, text
-              and JSON files in a folder you choose, readable without Chroniq.
-            </p>
-            <dl class="facts-list">
-              <div><dt>Audio and transcription</dt><dd>On your Mac</dd></div>
-              <div><dt>Outcomes</dt><dd>Local model or your provider</dd></div>
-              <div><dt>Archive</dt><dd>Open files, your folder</dd></div>
-              <div><dt>Credentials</dt><dd>macOS Keychain</dd></div>
-              <div><dt>Account and analytics</dt><dd>None</dd></div>
-            </dl>
+            </section>
           </div>
         </div>
+        <p class="fine">All screenshots show the Mac app with fictional meetings, files and example answers. Select any image to open it full size.</p>
       </section>
 
-      <section class="section" id="publishing" aria-labelledby="publishing-title">
-        <div class="split">
-          <div class="reveal">
-            <p class="eyebrow">Optional Google Docs publishing</p>
-            <h2 id="publishing-title">Share the outcome.<br />Never the audio.</h2>
-            <p class="lead">
-              Connect Google Drive, choose a folder and acknowledge what will be shared.
-              Chroniq then keeps one document per meeting up to date, with outcomes,
-              transcript and metadata in separate tabs.
-            </p>
-            <ul class="checks">
-              <li>Access limited to files Chroniq creates or you select</li>
-              <li>Tabs you add yourself are never touched</li>
-              <li>Publishing stays independent of local processing</li>
-            </ul>
-            <p class="legal-note">
-              Read how Google data is handled in the <a href="privacy.html">Privacy Policy</a>
-              and the <a href="terms.html">Terms of Service</a>.
-            </p>
-          </div>
-          <figure class="document-visual reveal" aria-label="Illustration of the document Chroniq publishes">
-            <div class="document-page">
-              <h3>Northstar design review</h3>
-              <div class="document-tabs" aria-hidden="true"><span>Artifacts</span><span>Transcript</span><span>Metadata &amp; Metrics</span></div>
-              <h4>Summary</h4>
-              <p>The team reviewed the Northstar prototype and agreed to focus the next iteration on a clearer first-run experience, with updated screens on Thursday.</p>
-              <h4>Decisions</h4>
-              <ul><li>Test the revised prototype with five new participants.</li></ul>
-              <h4>Action items</h4>
-              <ul><li>Prepare the updated prototype — Alex, Thursday.</li></ul>
-            </div>
-            <figcaption>Illustration of a published document · fictional content</figcaption>
-          </figure>
+      <section class="chapter night" id="providers" aria-labelledby="providers-title">
+        <div class="heading reveal">
+          <p class="eyebrow">AI models</p>
+          <h2 id="providers-title">All on your Mac.<br /><em>Or with your provider.</em></h2>
+          <p>Choose one model in Settings for meeting notes, Clean read and Ask. Transcription, speaker detection and search indexing always run locally.</p>
+        </div>
+        <div class="models reveal">
+          <section>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="17" rx="2"/><path d="M12 27h8m-4-5v5M11 14v1m3-4v7m4-9v9m3-5v2"/></svg>
+            <h3>Run entirely offline</h3>
+            <p>Find a compatible GGUF model on Hugging Face inside Chroniq or import your own. Once the models and language assets are installed, you can work offline. The local llama.cpp service has no network access.</p>
+            <strong>Chroniq never switches to a remote model on its own.</strong>
+          </section>
+          <section>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 24a7 7 0 0 1-1-14 9 9 0 0 1 17 4 5 5 0 0 1-1 10H10Z"/></svg>
+            <h3>Connect your own provider</h3>
+            <p>Choose Google Gemini, OpenAI, Anthropic or an OpenAI-compatible inference server that passes Chroniq’s structured output check. Review the disclosure before sending text directly to the provider.</p>
+            <strong>Keys and tokens stay in the macOS Keychain.</strong>
+          </section>
         </div>
       </section>
 
-      <section class="section tinted" id="reliability" aria-labelledby="reliability-title">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Built for trust</p>
-          <h2 id="reliability-title">Transparent when it works.<br />Clear when it doesn’t.</h2>
+      <section class="chapter information" id="privacy" aria-labelledby="privacy-title">
+        <div class="heading">
+          <p class="eyebrow">Privacy &amp; storage</p>
+          <h2 id="privacy-title">Your archive,<br /><em>your rules.</em></h2>
+          <a href="privacy.html">Read the Privacy Policy →</a>
         </div>
-        <div class="rows">
-          <article class="reveal"><span>01</span><h3>Durable progress</h3><p>Recording survives interruptions and processing resumes after a restart, without losing finished work.</p></article>
-          <article class="reveal"><span>02</span><h3>Explicit fixes</h3><p>A missing setting or a provider error is shown with its cause and a single next step. Nothing starts behind your back.</p></article>
-          <article class="reveal"><span>03</span><h3>Deliberate regeneration</h3><p>Rewrite the outcomes from the current transcript, or rebuild everything from the original audio — always your choice.</p></article>
+        <div class="notes">
+          <h3>Keep the original files</h3>
+          <p>Open your archive in Finder. Audio is stored as FLAC, with text and JSON files you can inspect outside Chroniq. Arrange meetings in folders and add labels. No Chroniq account or analytics.</p>
+          <h3>Know what leaves your Mac</h3>
+          <p>Remote models receive text and instructions. Meeting notes and Clean read can include the transcript and participant names. Ask sends your question and relevant excerpts, including document text. Chroniq never sends audio or voiceprints to a provider.</p>
+          <h3 id="publishing">Publish to Google Docs if you choose</h3>
+          <p>Connect Drive, select a folder and review what you’ll share. Enable automation to keep one document per meeting up to date with notes, transcript and metadata in separate tabs. Your own tabs stay untouched. Audio stays local.</p>
         </div>
       </section>
 
-      <section class="section" id="questions" aria-labelledby="questions-title">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Questions</p>
-          <h2 id="questions-title">Before your first meeting.</h2>
+      <section class="chapter information tint" id="questions" aria-labelledby="questions-title">
+        <div class="heading">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="questions-title">Before you<br /><em>press record.</em></h2>
         </div>
         <div class="faq">
-          <details><summary>What do I need?</summary><p>A Mac with Apple silicon and macOS 15 or later. Live transcription with Apple SpeechTranscriber needs macOS 26 and the language assets you enable in Settings; NVIDIA Parakeet transcribes after recording on macOS 15 with a one-time model download.</p></details>
-          <details><summary>Can everything run without the cloud?</summary><p>Yes. Transcription is always local, and with a local GGUF model the outcomes are written on your Mac too, offline once the model is installed. Model downloads contact Hugging Face; Apple’s speech assets are managed by macOS.</p></details>
-          <details><summary>What do remote providers receive?</summary><p>Only the transcript text and the generation instructions, sent directly from your Mac with your own key after you acknowledge the disclosure. Never audio. Responses are checked before anything is saved.</p></details>
-          <details><summary>Do recording reminders listen to my meetings?</summary><p>No. When enabled, Chroniq checks once a second which apps are using a microphone input. It never opens an audio device or reads audio, and it records only after you click Start recording.</p></details>
-          <details><summary>Can I correct or redo the results?</summary><p>Edit the transcript and every outcome directly. Regenerate the outcomes from the current transcript, or everything from the two saved audio tracks. Regeneration replaces earlier edits only within the scope you confirm.</p></details>
-          <details><summary>How do I install Chroniq?</summary><p>Open the DMG, drag Chroniq onto Applications and open it from there. The app and the disk image are signed and notarized by Apple.</p></details>
+          <details><summary>Can I use Chroniq without an API key?</summary><p>Yes. Choose a local GGUF model for generation and Ask. Recording, transcription and search work independently of an AI provider. Download the models and language assets you need before going offline.</p></details>
+          <details><summary>Will it ever start recording automatically?</summary><p>No. Optional reminders use microphone activity metadata to tell when another app is using a microphone. They never open a device or listen to audio. Ignore an app from the reminder or choose Start Recording. Get permission from participants before recording.</p></details>
+          <details><summary>Can I delete a voiceprint?</summary><p>Yes. Voiceprints are off by default and stored only on this Mac. Forget one person or clear all voiceprints in Settings. Turning the feature off also removes the saved voiceprints.</p></details>
+          <details><summary>Can I correct a transcript or redo the notes?</summary><p>Edit the transcript or generated notes directly. Regenerate notes from the corrected text or start again from the saved tracks. Regeneration replaces edits within the scope you confirm.</p></details>
+          <details><summary>What happens if processing stops?</summary><p>Chroniq saves progress locally. If a model, permission or setting is missing, it points you to the fix. Retry with the saved settings or regenerate with a new model.</p></details>
+          <details><summary>How do I install and update Chroniq?</summary><p>On an Apple silicon Mac running macOS 15 or later, open the DMG and drag Chroniq into Applications. Check for updates in the app or opt in to scheduled checks. If you have 0.5.1 or earlier, download the new version once.</p></details>
         </div>
       </section>
 
-      <section class="section download" id="download" aria-labelledby="download-title">
-        <div class="reveal">
-          <img class="lockup" src="assets/ChroniqLockup-2x.png" alt="Chroniq" width="280" height="72" />
-          <h2 id="download-title">Keep the conversation.<br />Carry the work forward.</h2>
-          <a class="button button-light" href="https://github.com/SysCake/chroniq-site/releases/download/v0.6.1/Chroniq-0.6.1-macOS-arm64.dmg" data-release-link>
-            <span data-release-label>Download Chroniq 0.6.1</span>
-            <span class="button-arrow" aria-hidden="true">↓</span>
-          </a>
-          <p class="download-meta" data-release-meta>Chroniq 0.6.1 · macOS 15 or later · Apple silicon · Signed and notarized</p>
-          <a class="release-notes" href="https://github.com/SysCake/chroniq-site/releases/tag/v0.6.1">Release notes and checksum</a>
-        </div>
+      <section class="download night" id="download" aria-labelledby="download-title">
+        <img src="assets/ChroniqMarkReversed.svg" alt="" width="58" height="58" />
+        <h2 id="download-title">Bring <em>Chroniq</em> to your Mac.</h2>
+        <a class="button" href="https://github.com/SysCake/chroniq-site/releases/download/v0.6.1/Chroniq-0.6.1-macOS-arm64.dmg" data-release-link>
+              <svg width="18" height="21" viewBox="0 0 24 28" fill="currentColor" aria-hidden="true"><path d="M19.6 14.8c0-2.6 2.1-4.1 3-4.7-1.6-2.4-4.1-2.7-5-2.8-2.2-.2-4.2 1.3-5.3 1.3-1.1 0-2.8-1.2-4.6-1.2C3.9 7.5 1 10.6 1 15.1c0 3.2 1.3 6.7 3 9.1 1.1 1.6 2.2 3.1 4 3 1.7 0 2.4-1.1 4.5-1.1 2.1 0 2.7 1.1 4.5 1.1 1.8-.1 2.9-1.6 4-3.1 1.2-1.8 1.8-3.5 1.9-3.6-.1 0-3.3-1.3-3.3-5.7ZM16.3 4.7c1-1.2 1.6-2.9 1.5-4.5-1.4.1-3.2.9-4.2 2.1-.9 1-1.7 2.7-1.5 4.3 1.6.1 3.2-.7 4.2-1.9Z"/></svg>
+              <span data-release-label>Download Chroniq 0.6.1</span>
+            </a>
+        <p class="requirements" data-release-meta>Chroniq 0.6.1 · macOS 15 or later · Apple silicon · Signed and notarized</p>
+        <a class="release-notes" href="https://github.com/SysCake/chroniq-site/releases/tag/v0.6.1">Release notes and checksum ↗</a>
       </section>
     </main>
 
@@ -397,9 +298,14 @@
       <p class="copyright">© 2026 Syscake S.r.l. All rights reserved.</p>
     </footer>
 
-    <noscript>
-      <div class="noscript-note">JavaScript is optional. Downloads and screenshots work without it.</div>
-    </noscript>
-    <script type="module" src="site.js"></script>
+    <dialog class="viewer" aria-label="Screenshot viewer">
+      <div class="viewer-bar">
+        <span>Chroniq · Fictional data</span>
+        <a target="_blank" rel="noopener">Full size ↗</a>
+        <button type="button" aria-label="Close preview" autofocus>×</button>
+      </div>
+      <div class="viewer-content"></div>
+    </dialog>
+    <script defer src="site.js"></script>
   </body>
 </html>

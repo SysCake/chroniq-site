@@ -1,7 +1,7 @@
 {
   "name": "Chroniq",
   "short_name": "Chroniq",
-  "description": "Meetings, kept close. Next steps, made clear.",
+  "description": "Record, transcribe and search meetings and documents on your Mac. Ask questions and track next steps.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#F7F6F2",
