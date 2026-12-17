@@ -7,30 +7,29 @@
     <language>en</language>
     <sparkle:bundleIdentifier>it.syscake.chroniq</sparkle:bundleIdentifier>
     <item>
-      <title>Chroniq 0.6.0</title>
-      <pubDate>Thu, 17 Dec 2026 03:38:40 +0000</pubDate>
-      <link>https://github.com/SysCake/chroniq-site/releases/tag/v0.6.0</link>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <title>Chroniq 0.6.1</title>
+      <pubDate>Thu, 17 Dec 2026 15:28:27 +0000</pubDate>
+      <link>https://github.com/SysCake/chroniq-site/releases/tag/v0.6.1</link>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description sparkle:format="plain-text">What’s new in 0.6.0
-Ask: put a question to your meetings and documents and get an answer with numbered sources you can open. It uses the artifact model you already selected, local or remote.
-Search everything: a new Home, with Search, To-dos, Questions and Documents across all your meetings. Optional on-device semantic search also finds what you mean, across languages.
-Knowledge: add folders of PDF, Office, text and other documents, or pick files from Google Drive, and search them together with your meetings.
-Who said what: Chroniq can tell the voices in a recording apart, let you name them, and use those names in the transcript, the outputs and Google Docs. Until then the transcript names the recording, Microphone or Meeting, instead of calling it You. Optional voiceprints, off by default and kept only on this Mac, suggest people you already confirmed.
-People and participants, reusable participant sets, and owners and due dates on action items.
-Questions: every meeting can list the questions that were asked and whether they were answered.
-Clean read: a tidied view of the transcript without fillers and false starts. The original transcript stays untouched.
-Pause the microphone, the system audio or both while recording, and continue a finished meeting later with Continue Recording.
-Folders and labels to organize meetings, with drag and drop.
-Parakeet Ultra, a new recommended transcription model, and a corrected encoder for Parakeet v3.
-New models: the Gemini 4 family, GPT-6.3 Astra and the current OpenAI and Anthropic models.</description>
-      <enclosure url="https://github.com/SysCake/chroniq-site/releases/download/v0.6.0/Chroniq-0.6.0-macOS-arm64.dmg" length="23987249" type="application/octet-stream" sparkle:edSignature="o+rrr8H/qlPvDbm7nILJ5pzZUj1HgFRcW8lc9ufrmJFb/3ec796ZgHuPTB6aQke/vq7gMkxPqELwXXIMHxMqDQ=="/>
+      <description sparkle:format="plain-text">What’s new in 0.6.1
+Make Home yours: Settings → Home chooses which widgets to show and what each one lists. To-dos can be yours, assigned to others, unassigned or any combination; meetings can come from one folder; questions can be filtered by answer and by who asked.
+When generating the outputs fails, two buttons now say clearly what you can do: Retry with Saved Settings continues with the model the meeting already used, and Regenerate with New Settings starts over with the model now selected in Settings.
+Ask also finds passages by meaning when it uses a local model, if semantic search is turned on.
+Ask shows how many tokens each answer used.
+The live transcript is easier to find: Home opens the meeting being recorded, every other screen links to it, and a continued meeting shows its live text too. When a recording has no live transcript, Chroniq says why and takes you to the setting.
+When a feature needs something that is missing, such as a model, a language or a permission, Chroniq names it and opens the right setting.
+Settings always waits for your saved transcription method, so it can no longer show or save a different one in its place.
+How to update
+From 0.6.0, use Check for Updates in Chroniq, or wait for the automatic check if you turned it on.
+From 0.5.1 or earlier, download this version once and replace the app, then read the notes of 0.6.0: it asks you to accept the updated processing notices.</description>
+      <enclosure url="https://github.com/SysCake/chroniq-site/releases/download/v0.6.1/Chroniq-0.6.1-macOS-arm64.dmg" length="24116531" type="application/octet-stream" sparkle:edSignature="pAKotGryLSFm5Y5WDlTuQTeNp8C6j2lyvte4OIOB9TocMS/kfRRn9pgiSi5DNxTDOYYdcv7zIYH6euolFxlvAg=="/>
     </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: GEEC9EYNrdfjViLoLMLrmjLMMNgO5EN2LDiuZjLXjVxR2SlpgnfzTU5Myk4voEDLvC6AXBtMVPUKswlPAmSyCQ==
-length: 2729
+edSignature: 5VkX5Cwjzk7sIYp1mEAmPn6hpJSXL+MS+w5rkNYUZmqJ/L5lakdUv9Xbz/Qv7wxfP6gUxRylAwdhpLECIpaVBw==
+length: 2608
 -->
