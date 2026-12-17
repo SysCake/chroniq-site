@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Chroniq</title>
+    <link>https://chroniq.syscake.it/</link>
+    <description>Chroniq updates</description>
+    <language>en</language>
+    <sparkle:bundleIdentifier>it.syscake.chroniq</sparkle:bundleIdentifier>
+    <item>
+      <title>Chroniq 0.6.0</title>
+      <pubDate>Thu, 17 Dec 2026 03:38:40 +0000</pubDate>
+      <link>https://github.com/SysCake/chroniq-site/releases/tag/v0.6.0</link>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description sparkle:format="plain-text">What’s new in 0.6.0
+Ask: put a question to your meetings and documents and get an answer with numbered sources you can open. It uses the artifact model you already selected, local or remote.
+Search everything: a new Home, with Search, To-dos, Questions and Documents across all your meetings. Optional on-device semantic search also finds what you mean, across languages.
+Knowledge: add folders of PDF, Office, text and other documents, or pick files from Google Drive, and search them together with your meetings.
+Who said what: Chroniq can tell the voices in a recording apart, let you name them, and use those names in the transcript, the outputs and Google Docs. Until then the transcript names the recording, Microphone or Meeting, instead of calling it You. Optional voiceprints, off by default and kept only on this Mac, suggest people you already confirmed.
+People and participants, reusable participant sets, and owners and due dates on action items.
+Questions: every meeting can list the questions that were asked and whether they were answered.
+Clean read: a tidied view of the transcript without fillers and false starts. The original transcript stays untouched.
+Pause the microphone, the system audio or both while recording, and continue a finished meeting later with Continue Recording.
+Folders and labels to organize meetings, with drag and drop.
+Parakeet Ultra, a new recommended transcription model, and a corrected encoder for Parakeet v3.
+New models: the Gemini 4 family, GPT-6.3 Astra and the current OpenAI and Anthropic models.</description>
+      <enclosure url="https://github.com/SysCake/chroniq-site/releases/download/v0.6.0/Chroniq-0.6.0-macOS-arm64.dmg" length="23987249" type="application/octet-stream" sparkle:edSignature="o+rrr8H/qlPvDbm7nILJ5pzZUj1HgFRcW8lc9ufrmJFb/3ec796ZgHuPTB6aQke/vq7gMkxPqELwXXIMHxMqDQ=="/>
+    </item>
+  </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: GEEC9EYNrdfjViLoLMLrmjLMMNgO5EN2LDiuZjLXjVxR2SlpgnfzTU5Myk4voEDLvC6AXBtMVPUKswlPAmSyCQ==
+length: 2729
+-->

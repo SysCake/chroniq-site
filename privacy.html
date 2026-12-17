@@ -30,7 +30,7 @@
         <a href="privacy.html" aria-current="page">Privacy</a>
         <a href="terms.html">Terms</a>
       </nav>
-      <a class="header-download" data-release-link href="https://github.com/SysCake/chroniq-site/releases/download/v0.5.1/Chroniq-0.5.1-macOS-arm64.dmg"><span data-release-label="compact">Download 0.5.1</span></a>
+      <a class="header-download" data-release-link href="https://github.com/SysCake/chroniq-site/releases/download/v0.6.0/Chroniq-0.6.0-macOS-arm64.dmg"><span data-release-label="compact">Download 0.6.0</span></a>
     </header>
 
     <main id="main">
@@ -39,7 +39,7 @@
           <p class="legal-kicker">Legal · Privacy</p>
           <h1 id="legal-title">Privacy,<br />kept explicit.</h1>
           <p class="legal-hero-lead">Chroniq is built around local control. This policy explains what stays on your Mac, how local models work, what you may choose to send to a model provider or Google, and what Syscake receives.</p>
-          <p class="legal-meta"><span>Effective September 16, 2026</span><span>Last updated October 9, 2026</span></p>
+          <p class="legal-meta"><span>Effective September 16, 2026</span><span>Last updated December 16, 2026</span></p>
         </div>
       </section>
 
@@ -99,8 +99,10 @@
             <p>If you select Gemini, configure its API key, acknowledge its disclosure, and request generated outcomes, Chroniq sends the current editable transcript and generation instructions directly from your Mac to the Google Gemini API. Google may receive the transcript, generated response, request metadata, IP address, and other technical data needed to provide the service. Your API key is stored in the macOS Keychain. Audio is not sent.</p>
             <h3>OpenAI, Anthropic and OpenAI-compatible servers</h3>
             <p>If you select OpenAI, Anthropic, or an OpenAI-compatible server, configure it, acknowledge its disclosure, and request generated outcomes, Chroniq sends the current editable transcript and generation instructions directly from your Mac to that provider: the OpenAI Responses API, the Anthropic Messages API, or the server address you enter. The provider may receive the transcript, generated response, request metadata, IP address, and other technical data needed to provide the service. OpenAI requests are sent with response storage disabled. A server you configure is operated by you or a third party you choose, under its own terms. API keys and optional server tokens are stored in the macOS Keychain, scoped to their provider or server. Audio is not sent.</p>
+            <h3>Clean read and Ask</h3>
+            <p>With a remote provider selected, two further features you start yourself send text to that same provider. Clean read sends the meeting transcript. Ask sends your question and matching text from your meetings and from the documents you added to Knowledge, including files you picked from Google Drive. Artifact generation and Clean read may also send the names of the participants you assigned. With a local GGUF model, all of this stays on your Mac.</p>
             <h3>Google Drive document publishing</h3>
-            <p>If you connect Google Drive, select a destination folder, acknowledge the disclosure, and enable publishing, Chroniq sends meeting titles, generated artifacts, transcripts, meeting metadata, processing timings, and token-usage metrics directly to Google Drive and Google Docs. Chroniq requests only the <code>drive.file</code> permission, which limits access to files you select for, open with, or create through Chroniq.</p>
+            <p>If you connect Google Drive, select a destination folder, acknowledge the disclosure, and enable publishing, Chroniq sends meeting titles, generated artifacts, transcripts, the names of people you assigned to speakers, meeting metadata, processing timings, and token-usage metrics directly to Google Drive and Google Docs. Chroniq requests only the <code>drive.file</code> permission, which limits access to files you select for, open with, or create through Chroniq.</p>
             <p>Chroniq stores the Google refresh token in the macOS Keychain and holds short-lived access tokens in memory. Non-secret folder and publishing state is stored locally. Disconnecting removes the local refresh token and attempts to revoke it, disables automation, and does not delete documents already created in your Drive.</p>
             <div class="legal-callout">
               <p><strong>Google API Limited Use.</strong></p>
@@ -136,6 +138,7 @@
             <h2>8. Retention, controls, and deletion</h2>
             <ul>
               <li>Local meetings, audio, artifacts, generation checkpoints, and diagnostics remain until you delete them or remove the relevant local data. Model installations and partial downloads are managed separately in Settings.</li>
+              <li>Voiceprints are off by default. If you turn them on, they are stored only on this Mac and never sent anywhere. Deleting a meeting in Chroniq deletes its voice samples and any voiceprint learned from that meeting alone; you can delete all voiceprints in Settings.</li>
               <li>Google documents remain in your Drive until you delete them under your Google account’s controls.</li>
               <li>Google authorization remains until you disconnect Chroniq, revoke access in your Google Account, or Google expires or revokes it.</li>
               <li>Support communications are retained only as long as reasonably necessary to resolve the request, maintain business records, and comply with law.</li>
